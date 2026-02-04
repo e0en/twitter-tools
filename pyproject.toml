@@ -1,0 +1,27 @@
+[project]
+name = "twitter-tools"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.5.1",
+    "ruff>=0.15.0",
+    "ty>=0.0.14",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.ty.rules]
+# Strict mode: treat warnings as errors
+possibly-unresolved-reference = "error"
+invalid-argument-type = "error"
+invalid-return-type = "error"
